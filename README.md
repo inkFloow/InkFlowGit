@@ -42,3 +42,7 @@ Sign in with Google coming soon on the site.
 
 ## Flow score
 Terminal ranks Ink tokens with a Flow score 0-100.
+
+## Pages
+- / terminal.html terms.html privacy.html risk.html research.html stats.html brand.html docs.html
+- Early access via Formspree, countdown 13:00 UTC
