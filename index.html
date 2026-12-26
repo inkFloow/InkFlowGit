@@ -72,7 +72,7 @@ fetch('https://www.hookit.fun/api/launches').then(r=>r.json()).then(d=>{
 <h3>Contract</h3><p id="ca" style="word-break:break-all">Launching soon on hookit</p>
 <button onclick="navigator.clipboard.writeText(document.getElementById('ca').textContent)" style="margin-top:14px;padding:12px 24px;border:0;border-radius:999px;background:var(--ink);color:#fff;font-weight:800">Copy contract</button>
 <p style="margin-top:18px">Launch countdown</p><h3 id="cd" style="font-size:30px;color:var(--ink)">--:--:--</h3><script>
-const target=new Date();target.setHours(20,0,0,0);if(target<new Date())target.setDate(target.getDate()+1);
+const target=new Date();target.setUTCHours(13,0,0,0);if(target<new Date())target.setDate(target.getDate()+1);
 setInterval(()=>{let d=target-new Date();let h=Math.floor(d/36e5),m=Math.floor(d%36e5/6e4),sec=Math.floor(d%6e4/1e3);document.getElementById('cd').textContent=h+'h '+m+'m '+sec+'s'},1000);
 </script></div>
 <h2 style="text-align:center;font-size:34px;margin:20px 0">What is $FLOW for?</h2>
