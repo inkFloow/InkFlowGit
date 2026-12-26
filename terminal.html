@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InkFlow Terminal</title><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+<style>body{background:#0b0c0e;color:#fff;font-family:Montserrat,sans-serif;margin:0;padding:24px}.wrap{max-width:900px;margin:auto}h1{font-size:40px}h1 span{color:#a78bfa}a{color:#a78bfa}.row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #222}</style></head>
+<body><div class="wrap"><h1>Ink<span>Flow</span> Terminal</h1><p>Live Ink tokens. <a href="/">Back home</a></p><div id="t">Loading…</div></div>
+<script>fetch('https://www.hookit.fun/api/launches').then(r=>r.json()).then(d=>{const p=(d.pools||[]).sort((a,b)=>(b.marketCap||0)-(a.marketCap||0)).slice(0,30);document.getElementById('t').innerHTML=p.map((x,i)=>`<div class="row"><span>#${i+1} <b>$${x.ticker}</b></span><span>${x.name}</span><span style="color:#a78bfa">$${Math.round(x.marketCap||0).toLocaleString()}</span></div>`).join('')})</script></body></html>
