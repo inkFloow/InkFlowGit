@@ -33,3 +33,12 @@ Trade fees flow to creator for marketing, collabs and listings.
 
 - $FLOW contract is announced on the site and X only. Never trust another address.
 - Nothing here is financial advice.
+
+## SEO
+robots.txt + sitemap.xml included. Submit sitemap in Google Search Console.
+
+## Early access
+Sign in with Google coming soon on the site.
+
+## Flow score
+Terminal ranks Ink tokens with a Flow score 0-100.
