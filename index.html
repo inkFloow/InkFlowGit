@@ -50,5 +50,23 @@ fetch('https://www.hookit.fun/api/launches').then(r=>r.json()).then(d=>{
   `<div style="display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line)"><b>$${p.ticker}</b><span>${p.name}</span><span>$${Math.round(p.marketCap||0).toLocaleString()}</span></div>`).join('');
 }).catch(()=>{document.getElementById('tokens').textContent='Live chart on hookit.fun';});
 </script>
+<style>.flowline{height:10px;border-radius:999px;background:linear-gradient(90deg,var(--ink),var(--blue),var(--ink));background-size:200% 100%;animation:flow 3s linear infinite;margin:34px 0}
+@keyframes flow{to{background-position:200% 0}}
+.stream{display:flex;gap:12px;overflow:hidden;margin:10px 0 40px}.stream div{flex:1;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;text-align:center;font-weight:800;color:var(--ink)}</style>
+<div class="flowline"></div>
+<h2 style="text-align:center;font-size:34px;margin:20px 0">How the flow works</h2>
+<div class="stream"><div>Trade 🌊</div><div>Fees flow 💧</div><div>Creator builds 🛠</div><div>Community grows 🚀</div></div>
+<div class="grid">
+<div class="card"><h3>🌊 Trade</h3><p>Every buy and sell moves the current.</p></div>
+<div class="card"><h3>💧 Fees flow</h3><p>Hook fees flow 100% to creator, fixed 3%.</p></div>
+<div class="card"><h3>🚀 Flow grows</h3><p>Marketing, collabs, listings. The current gets stronger.</p></div>
+</div>
+<div class="flowline"></div>
+<h2 style="text-align:center;font-size:34px;margin:20px 0">FAQ</h2>
+<div class="grid">
+<div class="card"><h3>What is InkFlow?</h3><p>A community token on Ink. Let the ink flow.</p></div>
+<div class="card"><h3>NFT?</h3><p>No. Plain token, no NFT games.</p></div>
+<div class="card"><h3>Where trade?</h3><p>On hookit, link above.</p></div>
+</div>
 <footer>InkFlow · <a href="https://inkfloow.xyz">inkfloow.xyz</a> · <a href="https://x.com/Inkflow_xyz" target="_blank" rel="noopener">@Inkflow_xyz</a><br>let the ink flow 🌊</footer>
 </div></body></html>
