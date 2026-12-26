@@ -1,0 +1,7 @@
+# InkFlow
+Let the ink flow. Community token on Ink.
+Site: http://inkfloow.xyz
+X: https://x.com/Inkflow_xyz
+Token: $FLOW plain token launching on hookit. Hook to Creator 100% + Fixed Fees 3%.
+Live Ink tokens: GET https://www.hookit.fun/api/launches
+Ink chainId 57073, RPC https://rpc-gel.inkonchain.com
