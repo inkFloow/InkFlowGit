@@ -82,7 +82,7 @@ fetch('https://www.hookit.fun/api/launches').then(r=>r.json()).then(d=>{
 <div class="card" style="background:#0b0c0e;color:#fff;margin-bottom:40px"><div id="term">Loading live Ink tokens…</div></div>
 <script>
 fetch('https://www.hookit.fun/api/launches').then(r=>r.json()).then(d=>{
- const pools=(d.pools||[]).sort((a,b)=>(b.marketCap||0)-(a.marketCap||0)).slice(0,10);
+ const pools=(d.pools||[]).sort((a,b)=>(b.marketCap||0)-(a.marketCap||0)).slice(0,30);
  document.getElementById('term').innerHTML=pools.map((p,i)=>
  `<div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #222"><span>#${i+1} <b>$${p.ticker}</b></span><span>${p.name}</span><span style="color:#a78bfa">$${Math.round(p.marketCap||0).toLocaleString()}</span></div>`).join('');
 });
